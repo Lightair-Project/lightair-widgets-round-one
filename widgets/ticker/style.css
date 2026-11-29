@@ -1,0 +1,40 @@
+@font-face{font-family:'Anton';src:url(fonts/anton-400-latin.woff) format('woff');font-weight:400;font-style:normal;font-display:block}
+@font-face{font-family:'Archivo';src:url(fonts/archivo-500-latin.woff) format('woff');font-weight:500;font-style:normal;font-display:block}
+@font-face{font-family:'Archivo';src:url(fonts/archivo-600-latin.woff) format('woff');font-weight:600;font-style:normal;font-display:block}
+@font-face{font-family:'Archivo';src:url(fonts/archivo-700-latin.woff) format('woff');font-weight:700;font-style:normal;font-display:block}
+/* The packs' shared base, put in front of every widget's own style.css when a pack is built. */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: transparent; overflow: hidden; }
+body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+img.emote { display: inline-block; vertical-align: middle; }
+/* Reduce motion (the widget's setting, or the computer's): entrances become short fades, and
+   nothing loops. A widget's own CSS can refine this under .reduce-motion. */
+.reduce-motion *, .reduce-motion *::before, .reduce-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 160ms !important;
+}
+
+/* Round One: slanted plates, big impact numerals. Anton for names and numbers, Archivo for the rest. */
+.w { font-family: 'Archivo', sans-serif; color: #fff; position: absolute; inset: 0; overflow: hidden; }
+.an { font-family: 'Anton', sans-serif; text-transform: uppercase; letter-spacing: .01em; font-weight: 400; }
+.lab { color: #b7bad0; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; font-size: 20px; }
+.ell { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bg { position: absolute; left: 8px; right: 8px; top: 0; bottom: 0; background: rgba(18, 19, 31, var(--pl)); transform: skewX(-10deg); }
+svg.ic { display: block; flex: none; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+@keyframes ro-flash { from { filter: brightness(3); } to { filter: none; } }
+@keyframes ro-pop { 0% { transform: scale(1.3); } 100% { transform: none; } }
+.reduce-motion .pop { animation: none !important; }
+
+.tk { position: absolute; inset: 0; display: flex; align-items: center; gap: 18px; padding: 0 34px 0 26px; }
+.chip { flex: none; background: var(--ac); color: #0b0c14; transform: skewX(-14deg); padding: 4px 18px; white-space: nowrap; }
+.chip.off { display: none; }
+.chip span { display: inline-block; transform: skewX(14deg); font-family: 'Anton', sans-serif; font-size: calc(24px * var(--k)); letter-spacing: .08em; text-transform: uppercase; }
+.nm { flex: 1; min-width: 0; display: flex; align-items: baseline; gap: 14px; white-space: nowrap; transition: opacity .3s ease, transform .3s ease; }
+.nm.out { opacity: 0; transform: translateX(30px); }
+.nm b { font-family: 'Anton', sans-serif; font-weight: 400; font-size: calc(36px * var(--k)); letter-spacing: .03em; text-transform: uppercase; flex: 0 1 auto; min-width: 0; }
+.nm b.none { font-size: 24px; color: #b7bad0; }
+.nm span { font-size: calc(24px * var(--k)); font-weight: 600; color: #e3e5f2; flex: 0 100 auto; min-width: 0; }
+.pg { display: flex; gap: 6px; }
+.pg i { width: 16px; height: 6px; background: rgba(255, 255, 255, .28); transform: skewX(-14deg); }
+.pg i.on { background: var(--ac); }

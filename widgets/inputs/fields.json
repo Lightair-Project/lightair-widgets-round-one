@@ -1,0 +1,60 @@
+{
+ "dpadAsStick": {
+  "type": "checkbox",
+  "label": "The d-pad moves the stick too",
+  "value": true,
+  "group": "Stick and buttons"
+ },
+ "deadzone": {
+  "type": "slider",
+  "label": "Dead zone (percent)",
+  "value": 15,
+  "min": 0,
+  "max": 50,
+  "step": 1,
+  "group": "Stick and buttons"
+ },
+ "palette": {
+  "type": "dropdown",
+  "label": "Accent",
+  "value": "yellow",
+  "options": {
+   "yellow": "Impact yellow",
+   "blue": "Blue",
+   "orange": "Orange",
+   "mint": "Mint",
+   "custom": "Custom (below)"
+  },
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Custom accent",
+  "value": "#FFE53B",
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 90,
+  "min": 30,
+  "max": 100,
+  "step": 1,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 140,
+  "step": 5,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

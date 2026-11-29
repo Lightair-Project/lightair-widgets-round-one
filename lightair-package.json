@@ -1,0 +1,61 @@
+{
+ "id": "io.github.lightair-project.round-one",
+ "name": "Round One",
+ "version": "1.0.0",
+ "lightair": ">=1.1 <2",
+ "licence": "MIT AND OFL-1.1",
+ "author": "Lightair",
+ "description": "Versus screens for fighting games and local tournaments: a versus card with player names and flags, a set score, round-won slams, alerts that hit like a super, chat, recent events, a goal, a countdown, a ticker, socials and a stick and buttons input overlay, in slanted plates with big impact numerals.",
+ "platforms": [
+  "macos",
+  "windows",
+  "ios",
+  "android"
+ ],
+ "contents": [
+  {
+   "kind": "widget",
+   "path": "widgets/alerts"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/round-won"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/versus"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/set-score"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/chat"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/recent"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/goal"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/countdown"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/ticker"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/socials"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/inputs"
+  }
+ ]
+}

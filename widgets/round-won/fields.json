@@ -1,0 +1,128 @@
+{
+ "p1Name": {
+  "type": "text",
+  "label": "Player 1",
+  "value": "NightOwl",
+  "group": "Players"
+ },
+ "p2Name": {
+  "type": "text",
+  "label": "Player 2",
+  "value": "TurboTaco",
+  "group": "Players"
+ },
+ "p1Color": {
+  "type": "colorpicker",
+  "label": "Player 1 colour",
+  "value": "#2E9CFF",
+  "group": "Players"
+ },
+ "p2Color": {
+  "type": "colorpicker",
+  "label": "Player 2 colour",
+  "value": "#FF8A1F",
+  "group": "Players"
+ },
+ "firstTo": {
+  "type": "number",
+  "label": "First to",
+  "value": 3,
+  "min": 1,
+  "max": 9,
+  "group": "Players"
+ },
+ "seconds": {
+  "type": "number",
+  "label": "Seconds on screen",
+  "value": 5,
+  "min": 2,
+  "max": 30,
+  "group": "Slam"
+ },
+ "overText": {
+  "type": "text",
+  "label": "Tag ({n} is the round)",
+  "value": "Round {n} over",
+  "group": "Slam"
+ },
+ "winsText": {
+  "type": "text",
+  "label": "Line",
+  "value": "wins the round",
+  "group": "Slam"
+ },
+ "setWord": {
+  "type": "text",
+  "label": "Word for the set",
+  "value": "Set",
+  "group": "Slam"
+ },
+ "p1Won": {
+  "type": "button",
+  "label": "Player 1 won the round",
+  "group": "Buttons (give these hotkeys in Automation)"
+ },
+ "p2Won": {
+  "type": "button",
+  "label": "Player 2 won the round",
+  "group": "Buttons (give these hotkeys in Automation)"
+ },
+ "undo": {
+  "type": "button",
+  "label": "Take back the last round",
+  "group": "Buttons (give these hotkeys in Automation)"
+ },
+ "hide": {
+  "type": "button",
+  "label": "Hide the slam now",
+  "group": "Buttons (give these hotkeys in Automation)"
+ },
+ "resetSet": {
+  "type": "button",
+  "label": "New set (0-0)",
+  "group": "Buttons (give these hotkeys in Automation)"
+ },
+ "palette": {
+  "type": "dropdown",
+  "label": "Accent",
+  "value": "yellow",
+  "options": {
+   "yellow": "Impact yellow",
+   "blue": "Blue",
+   "orange": "Orange",
+   "mint": "Mint",
+   "custom": "Custom (below)"
+  },
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Custom accent",
+  "value": "#FFE53B",
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 90,
+  "min": 30,
+  "max": 100,
+  "step": 1,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 140,
+  "step": 5,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}
